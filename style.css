@@ -189,8 +189,6 @@ button {
   transform: translateY(-6px);
 }
 
-/* HERO CARD FIXED */
-
 .hero-card {
   transform: none;
 }
@@ -319,8 +317,6 @@ button {
   margin-bottom: 18px;
   width: fit-content;
 }
-
-/* FEATURE COMPONENTS */
 
 .task,
 .automation,
